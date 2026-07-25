@@ -1,6 +1,5 @@
 # Digital Nurture 5.0 — Python Backend Frameworks
-### Python Full Stack Engineer Track — Hands-On Exercise Book (Output Log)
-
+### Python Backend Frameworks_HANDSON
 ---
 
 ## 📁 Project Structure
@@ -50,7 +49,9 @@ wired it to `/api/hello/` in `urls.py`.
 
 **Output Screenshots:**
 
-<!-- Drag & drop your HANDSON1 screenshots here (e.g. /api/hello/ response, Django "install worked" page) -->
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/5fd9b1a2-b0fa-4a45-9026-260ea10bc63b" />
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/c9a8db0b-cca7-4440-bb3d-20d96224c676" />
+
 
 ---
 
@@ -73,7 +74,12 @@ expected results; the admin interface supports search/filter and rejects duplica
 
 **Output Screenshots:**
 
-<!-- Drag & drop your HANDSON2 screenshots here (e.g. Django admin site, model registration, shell queries) -->
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/84c2faa5-3687-4c6e-8026-e17142a55932" />
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/bb2b9d86-5927-4c17-aa85-0e16f8af99d5" />
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/d5735b52-be31-4e4e-9e1f-44a062c2c12c" />
+
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/f5fb9293-8396-4bd1-8e73-e4ac1227f5f9" />
+
 
 ---
 
@@ -94,7 +100,12 @@ custom `/students/` action returns the correctly filtered list of enrolled stude
 
 **Output Screenshots:**
 
-<!-- Drag & drop your HANDSON3 screenshots here (e.g. DRF browsable API for Course List / Student List, 400 validation error) -->
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/cdf3d3c5-3eb5-401b-85e5-cf91dd99b234" />
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/8e5fc13a-f65b-4745-a61e-4b78e7aaf5b6" />
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/1914201f-50db-4b4f-bb18-0fd4554ba47a" />
+
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/0d2fbc6e-59e6-4b98-9a5a-6330f9353afa" />
+
 
 ---
 
@@ -115,8 +126,9 @@ falls back to Flask's default HTML error pages.
 descriptive message; unknown course IDs return 404.
 
 **Output Screenshots:**
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/accdb187-d77c-4afe-81a9-87c547462ab1" />
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/5f5aa7c2-2c80-4beb-9335-c984bb5ebc5d" />
 
-<!-- Drag & drop your HANDSON4 screenshots here (e.g. Postman GET/POST/PUT/DELETE on /api/courses/, 400 & 404 responses) -->
 
 ---
 
@@ -136,8 +148,10 @@ each model, and wired a JOIN-based `/api/courses/<id>/students/` route.
 the database; the `/students/` route returns the correct enrolled students via a JOIN.
 
 **Output Screenshots:**
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/29c72b90-7796-470c-ad36-bda923a708c3" />
 
-<!-- Drag & drop your HANDSON5 screenshots here (e.g. Postman GET empty list, POST create, GET 404 for missing course) -->
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/75305997-b71b-485b-8317-afbdc1639812" />
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/3a7cbfcf-de74-414a-a5c8-2a0319196bb0" />
 
 ---
 
@@ -160,6 +174,9 @@ field-level errors; `GET /api/courses/?skip=&limit=` returns the correctly pagin
 
 **Output Screenshots:**
 
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/4412d1d1-5537-4241-992f-f22db2faafd8" />
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/3c7007d5-d8a5-46a8-8cce-26f28fad5c3d" />
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/3db11613-aae2-49b7-8fd6-c87a4fd2675f" />
 
 
 
@@ -184,7 +201,11 @@ console; `/docs` shows grouped, well-documented endpoints.
 
 **Output Screenshots:**
 
-<!-- Drag & drop your HANDSON7 screenshots here (e.g. customised Swagger docs, POST course/student, POST enroll, GET /courses/{id}/students/) -->
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/961f7b72-c4d8-47ca-b78f-2a194c53c08d" />
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/ec758dd8-f890-4513-8e76-5e19de3013dd" />
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/972d8213-5caf-429f-9b5e-ab97f1630742" />
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/bb201d08-5507-4626-b7d5-fefdc2ae81da" />
+
 
 ---
 
@@ -205,9 +226,12 @@ single `{'error': {'code', 'message', 'field'}}` shape.
 envelope; all error responses follow the standardised format.
 
 **Output Screenshots:**
+<img width="1118" height="632" alt="image" src="https://github.com/user-attachments/assets/dfc20045-8054-44ec-b5cf-f002320a3a6f" />
 
+<img width="1126" height="642" alt="image" src="https://github.com/user-attachments/assets/b69c54cf-989c-4700-93e8-7a12750f1605" />
 
-
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/48b5ae68-fcb9-4fcf-b401-b1af8f7deb4e" />
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/b668090c-af07-4d81-9d79-a84756a1d1cd" />
 
 
 
