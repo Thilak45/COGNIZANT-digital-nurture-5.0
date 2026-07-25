@@ -160,7 +160,9 @@ field-level errors; `GET /api/courses/?skip=&limit=` returns the correctly pagin
 
 **Output Screenshots:**
 
-<!-- Drag & drop your HANDSON6 screenshots here (e.g. root {"message":"API running"}, Swagger /docs, Postman POST/GET with skip & limit) -->
+
+
+
 
 ---
 
@@ -204,7 +206,12 @@ envelope; all error responses follow the standardised format.
 
 **Output Screenshots:**
 
-<!-- Drag & drop your HANDSON8 screenshots here (e.g. paginated envelope response, PATCH update, standardised 404 error) -->
+
+
+
+
+
+
 
 ---
 
@@ -227,7 +234,11 @@ login implemented here.
 
 **Output Screenshots:**
 
-<!-- Drag & drop your HANDSON9 screenshots here (e.g. Swagger "Secure Gateway" docs with lock icons, 401 Not authenticated, authorize modal) -->
+<img width="602" height="338" alt="image" src="https://github.com/user-attachments/assets/f0e28572-19be-4556-991c-08d59091ad71" />
+
+<img width="602" height="338" alt="image" src="https://github.com/user-attachments/assets/b6918490-d9fa-4435-ae05-b07f3be8e974" />
+
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/ff536d62-3a37-49a4-a20c-b76a2610f604" />
 
 ---
 
@@ -252,7 +263,9 @@ Service; stopping Course Service causes the enrollment endpoint to return 503.
 
 **Output Screenshots:**
 
-<!-- Drag & drop your HANDSON10 screenshots here (e.g. gateway-routed course lookup, POST /api/students/{id}/enroll success) -->
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/016749e2-6634-43f7-a7c0-7aff6ae789ec" />
+
+
 
 ---
 
@@ -271,4 +284,4 @@ Service; stopping Course Service causes the enrollment endpoint to return 503.
 | 9 | JWT Auth, Password Hashing & CORS | Django / Flask / FastAPI |
 | 10 | Microservices Decomposition & API Gateway | Flask |
 
-## Submitted By: TILAK VELLACHI
+## Submitted By: VELLACHI TILAK (212223240172)
