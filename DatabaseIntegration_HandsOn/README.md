@@ -41,6 +41,7 @@ Created the full `college_db` schema from scratch: `CREATE TABLE` statements for
 **Output Screenshots:**
 
 **TASK-1**
+
 <img width="752" height="423" alt="image" src="https://github.com/user-attachments/assets/c49acf15-1cb9-44d9-ac30-38b557083a76" />
 
 **TASK-3**
@@ -59,7 +60,9 @@ Populated `college_db` with the sample data, added two extra students, updated a
 
 **Output Screenshots:**
 **TASK-1**
+
 <img width="753" height="422" alt="image" src="https://github.com/user-attachments/assets/e872f6c7-8d99-4287-b010-324e32ac54be" />
+
 <img width="753" height="422" alt="image" src="https://github.com/user-attachments/assets/d10b0cdf-632c-4c50-a3a6-d12c65b4921a" />
 
 **TASK-2**
@@ -195,4 +198,4 @@ Initialised Alembic (`alembic init migrations`), pointed it at `college_db_orm`,
 | 6 | ORM Integration | SQLAlchemy (Python) |
 | 7 | Migrations & Versioning | Alembic |
 
-## Submitted By: NARRA RAMYA(212223040128)
+## Submitted By: VELLAHI TILAK (212223240172)
